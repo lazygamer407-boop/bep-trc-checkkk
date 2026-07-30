@@ -1,0 +1,16 @@
+{
+  "name": "bep20-trc20-usdt-checker",
+  "version": "1.0.0",
+  "description": "Telegram bot to monitor BEP20 and TRC20 USDT transactions on multiple addresses",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "array.prototype.findindex": "^2.2.4",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "pdfkit": "^0.15.1"
+  }
+}
